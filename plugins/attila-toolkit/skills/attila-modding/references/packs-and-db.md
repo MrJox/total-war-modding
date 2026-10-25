@@ -3,7 +3,7 @@
 ## Pack files
 
 - Format `PFH4` (Attila). Header: magic, pack type/flags, dependency count/size, file count, index size, timestamp; then the file index; data is not compressed.
-- Pack type (low bits of the flags): 0 boot, 1 release, 2 patch, 3 mod, 4 movie. Mod-type packs load only when listed in `used_mods.txt` (written by the launcher). By modding-community convention, movie-type packs in `data\` load even when not listed; this was not verified in this DLL. Check a stray dev or test pack's type before blaming it or ruling it out.
+- Pack type (low bits of the flags): 0 boot, 1 release, 2 patch, 3 mod, 4 movie. Mod-type packs load only when listed in `used_mods.txt` (written by the launcher). Movie-type packs in `data\` load even when not listed (confirmed in the game on 2026-10-25: a leftover dev buildings pack shadowed the mod's buildings pack and crashed a battle load). Check a stray dev, test or backup pack's type before blaming it or ruling it out.
 - List or extract with RPFM (`scripts/rpfm.py` wraps these):
 
 ```bash

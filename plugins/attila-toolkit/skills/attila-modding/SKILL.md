@@ -36,7 +36,7 @@ Re-run `extract.py` whenever a pack changes. (A team editing packs during the da
 
 ## Pack types and the game's data layout
 
-- Vanilla: `data.pack` (all DB tables, DLC merged), `local_en.pack` (English loc), `tiles*.pack` (battle tiles), plus art, sound and movie packs. Anything in `data\` that is a *mod* pack loads only if `used_mods.txt` lists it. Movie-type packs load unlisted (community convention, unverified here).
+- Vanilla: `data.pack` (all DB tables, DLC merged), `local_en.pack` (English loc), `tiles*.pack` (battle tiles), plus art, sound and movie packs. Anything in `data\` that is a *mod* pack loads only if `used_mods.txt` lists it. Movie-type packs in `data\` load even when unlisted (confirmed 2026-10-25) and override same-path files from the mod packs, so a leftover dev or backup pack there can crash a battle load; see `attila-crash-dump`, section 0.
 - Folder layout inside packs: `attila-rpfm/references/attila-pack-layout.md` and `references/packs-and-db.md`.
 
 ## How the game merges DB data
