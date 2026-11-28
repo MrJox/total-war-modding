@@ -1,7 +1,7 @@
 {
   "name": "total-war-modding",
   "displayName": "Total War Modding Toolkit",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Agentic modding toolkit for Total War games. Built on Total War: Attila and The Dawnless Days (full skill set, engine notes and audits for Attila), with RPFM pack editing through an auto-started MCP that works for any RPFM-supported Total War game. Covers DB/loc/Lua/startpos, campaign events, AI, progression, battle tiles and terrain, weather, crash-dump and live debugging, runtime engine patching (twdll), pack auditing, file format specs, the Attila engine type header, BOB (Assembly Kit) automation and UI layouts.",
   "author": {
     "name": "Mr.Jox aka victimized"

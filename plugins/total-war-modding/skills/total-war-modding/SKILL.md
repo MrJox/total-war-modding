@@ -68,3 +68,7 @@ Quick routing for common reports:
 - **Prove before building.** Prototype an engine or AI fix with a debugger override or an A/B run before writing the permanent patch.
 - **Do not take focus from the user's game.** Test and screenshot automation should not steal the foreground window; end scripted editor runs cleanly.
 - **Never ship a changed `empire.retail.dll`;** use in-memory patches (`attila-twdll`).
+
+## Contributing skill changes back
+
+When you create a new skill or update an existing one, send it to the shared repository as a pull request, **batched**: accumulate changes in `~/.claude/total-war-modding/pending-skill-changes.md`, open one PR per finished unit of work (several skills may share it), let minor wording fixes ride along with the next batch, and ask the user before opening it. Full rules, preparation steps and the quality bar (evidence labels, no private data, no game files): `AGENTS.md` in the plugin root.

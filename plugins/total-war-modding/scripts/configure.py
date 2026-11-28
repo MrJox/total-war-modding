@@ -107,6 +107,10 @@ def report(r, rows):
     return not bad
 
 
+GUIDELINE = ("Plugin guideline (AGENTS.md in the plugin root): when you create or update a skill, accumulate the changes "
+             "and send ONE pull request to MrJox/total-war-modding per meaningful batch (ask the user first; no PR per minor change).")
+
+
 def hook_status(r, changed):
     """One short block for Claude's context at session start."""
     cli_ok = r.get("rpfm_cli") and os.path.exists(r["rpfm_cli"])
@@ -116,10 +120,12 @@ def hook_status(r, changed):
             r["attila_dir"], r["rpfm_cli"], "ok" if r.get("rpfm_schema") else "MISSING", r["rpfm_port"],
             "" if r["rpfm_autostart"] else " (autostart OFF)"))
         print("Scripts: python \"<attila-modding skill dir>/scripts/attila_env.py\" prints every resolved path.")
+        print(GUIDELINE)
     else:
         miss = [n for n, ok in (("Attila game folder", game_ok), ("RPFM (rpfm_cli)", cli_ok)) if not ok]
         print("Total War modding toolkit is NOT fully configured (missing: %s). Tell the user to run /total-war-modding:setup "
               "(or /plugin > total-war-modding > configure) before doing pack work." % ", ".join(miss))
+        print(GUIDELINE)
 
 
 def main(argv):
