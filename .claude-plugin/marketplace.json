@@ -1,14 +1,14 @@
 {
-  "name": "attila-modding",
-  "description": "Plugins for modding Total War: Attila and The Dawnless Days",
+  "name": "total-war-modding",
+  "description": "Claude Code plugins for agentic Total War modding (built on Total War: Attila and The Dawnless Days)",
   "owner": { "name": "Mr.Jox aka victimized" },
   "plugins": [
     {
-      "name": "attila-toolkit",
-      "source": "./plugins/attila-toolkit",
-      "description": "RPFM pack editing through an auto-started MCP, DB/loc/Lua knowledge, campaign event / AI / battle tile audits, crash-dump analysis, file format specs, the engine type header and BOB (Assembly Kit) command-line automation.",
+      "name": "total-war-modding",
+      "source": "./plugins/total-war-modding",
+      "description": "Go-to toolkit for Total War modding with Claude: RPFM pack editing through an auto-started MCP, DB/loc/Lua knowledge, campaign event / AI / progression / battle tile audits, weather and terrain formats, crash-dump analysis and live debugging, runtime engine patching (twdll), pack auditing, file format specs, the engine type header, BOB (Assembly Kit) automation and UI layout editing. Originally based on Attila modding; extendable to other Total War games.",
       "category": "development",
-      "keywords": ["total-war", "attila", "rpfm", "modding"]
+      "keywords": ["total-war", "attila", "rpfm", "modding", "warscape"]
     }
   ]
 }

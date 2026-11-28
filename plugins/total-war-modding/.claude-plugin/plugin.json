@@ -1,0 +1,56 @@
+{
+  "name": "total-war-modding",
+  "displayName": "Total War Modding Toolkit",
+  "version": "2.0.0",
+  "description": "Agentic modding toolkit for Total War games. Built on Total War: Attila and The Dawnless Days (full skill set, engine notes and audits for Attila), with RPFM pack editing through an auto-started MCP that works for any RPFM-supported Total War game. Covers DB/loc/Lua/startpos, campaign events, AI, progression, battle tiles and terrain, weather, crash-dump and live debugging, runtime engine patching (twdll), pack auditing, file format specs, the Attila engine type header, BOB (Assembly Kit) automation and UI layouts.",
+  "author": {
+    "name": "Mr.Jox aka victimized"
+  },
+  "license": "MIT",
+  "keywords": [
+    "total-war",
+    "attila",
+    "rpfm",
+    "modding",
+    "tdd",
+    "dawnless-days",
+    "bob",
+    "assembly-kit",
+    "twdll",
+    "crash-dump",
+    "warscape"
+  ],
+  "userConfig": {
+    "attila_dir": {
+      "type": "directory",
+      "title": "Total War: ATTILA folder",
+      "description": "The folder that holds Attila.exe and the data folder. Leave blank to auto-detect it from your Steam libraries."
+    },
+    "rpfm_dir": {
+      "type": "directory",
+      "title": "RPFM folder",
+      "description": "The folder that holds rpfm_cli and rpfm_server (RPFM 4.x release). Leave blank to auto-detect (PATH, Downloads, Desktop, Program Files ...)."
+    },
+    "work_dir": {
+      "type": "directory",
+      "title": "Work folder (optional)",
+      "description": "Short folder for extracted packs and reports. Keep the path short (Windows MAX_PATH). Blank = a folder named attila_work in the system temp area."
+    },
+    "mod_packs": {
+      "type": "string",
+      "title": "Mod packs to analyse (optional)",
+      "description": "Semicolon-separated pack file names from the game's data folder that the audit scripts treat as your mod, e.g. my_mod.pack;my_mod_text.pack. Blank = the enabled tdd_pack*.pack files (The Dawnless Days)."
+    },
+    "rpfm_autostart": {
+      "type": "boolean",
+      "title": "Start rpfm_server automatically",
+      "description": "Launch rpfm_server in the background when the RPFM MCP is used, and stop it when the last session ends (only if the toolkit started it).",
+      "default": true
+    },
+    "wce_ui_path": {
+      "type": "string",
+      "title": "wce-ui executable (optional)",
+      "description": "Full path of wce-ui(.exe), the UI layout editor's command line and MCP server from the Warscape Community Editor. Blank = look in this plugin's bin folder and on PATH."
+    }
+  }
+}
